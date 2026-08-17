@@ -1,0 +1,23 @@
+body {
+    background-color: deeppink;
+    text-align: center;
+    font-family: arial;
+}
+ 
+h1 {
+    color: aqua;
+}
+
+button {
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+p {
+    color: blue;
+}
+
+h2 {
+    color: rgb(86, 226, 43);
+}
